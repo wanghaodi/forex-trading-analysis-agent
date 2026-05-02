@@ -1,0 +1,14 @@
+{
+  "planned": {
+    "entry": 2350,
+    "stop": 2342,
+    "target": 2368
+  },
+  "actual": {
+    "entry": 2352,
+    "result": "loss",
+    "stop_moved": false,
+    "overtrading": false,
+    "revenge_trade": false
+  }
+}
